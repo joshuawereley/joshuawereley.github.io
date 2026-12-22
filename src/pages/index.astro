@@ -51,5 +51,35 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                 {projects.map((project) => <ProjectCard project={project} />)}
             </div>
         </section>
+
+        <section class="section shell reveal" id="about" aria-labelledby="about-heading">
+            <SectionHeading index="02" title="About" id="about-heading" />
+            <div class="about-grid">
+                <div class="about-primary">
+                    <p>
+                        I am pursuing a BSc Honours in Computer Science at the University of
+                        Pretoria, following my BSc in Computer Science. Alongside my studies, I
+                        enjoy tutoring and mentoring fellow learners through challenging concepts.
+                    </p>
+                    <p>
+                        I am drawn to dependable systems, thoughtful web applications, and
+                        security-conscious software. I welcome opportunities to contribute and learn
+                        with teams across the world.
+                    </p>
+                </div>
+                <div class="about-column">
+                    <h3>Currently learning</h3>
+                    <p>Full-stack development, systems design, and security fundamentals.</p>
+                </div>
+                <div class="about-column">
+                    <h3>Interests</h3>
+                    <ul class="bracket-list">
+                        <li>Software architecture</li>
+                        <li>Digital forensics</li>
+                        <li>Generic programming</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
     </main>
 </BaseLayout>

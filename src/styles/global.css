@@ -51,3 +51,18 @@ a {
         width: min(100% - 4rem, 76rem);
     }
 }
+.skip-link {
+    position: fixed;
+    z-index: 30;
+    top: 0.75rem;
+    left: 0.75rem;
+    transform: translateY(-200%);
+    padding: 0.7rem 1rem;
+    background: var(--accent-strong);
+    color: #0c1512;
+    font-family: var(--font-mono);
+    font-weight: 700;
+}
+.skip-link:focus {
+    transform: translateY(0);
+}

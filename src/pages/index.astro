@@ -1,8 +1,19 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { site } from '../data/site.ts';
 ---
 
 <BaseLayout>
+    <header class="site-header">
+        <nav class="shell navigation" aria-label="Primary navigation">
+            <a class="wordmark" href="#top" aria-label="Joshua Wereley home">JW<span>.</span></a>
+            <div class="nav-links">
+                <a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href={`mailto:${site.email}`}>Email</a>
+            </div>
+        </nav>
+    </header>
     <main id="main-content">
     </main>
 </BaseLayout>

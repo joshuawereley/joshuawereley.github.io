@@ -66,3 +66,43 @@ a {
 .skip-link:focus {
     transform: translateY(0);
 }
+.site-header {
+    border-bottom: 1px solid var(--line);
+    background: rgb(12 21 18 / 0.88);
+}
+.navigation {
+    display: flex;
+    min-height: 4.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.wordmark {
+    min-width: 44px;
+    color: var(--ink);
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.08em;
+    text-decoration: none;
+}
+.wordmark span {
+    color: var(--accent);
+}
+.nav-links {
+    display: flex;
+    gap: clamp(0.15rem, 2vw, 1rem);
+}
+.nav-links a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    padding-inline: 0.5rem;
+    color: var(--muted);
+    font-size: 0.75rem;
+    text-decoration: none;
+}
+.nav-links a:hover {
+    color: var(--accent-strong);
+    text-decoration: underline;
+    text-underline-offset: 0.35rem;
+}

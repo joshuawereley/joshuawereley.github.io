@@ -1,0 +1,9 @@
+---
+const { index, title, id } = Astro.props;
+---
+
+<div class="section-heading" aria-labelledby={id}>
+    <span class="section-index" aria-hidden="true">{index}</span>
+    <h2 id={id}>{title}</h2>
+    <span class="heading-rule" aria-hidden="true"></span>
+</div>

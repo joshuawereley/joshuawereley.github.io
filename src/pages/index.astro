@@ -1,7 +1,10 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
 import HeroGraphic from '../components/HeroGraphic.astro';
-import { site } from '../data/site.ts';
+import ProjectCard from '../components/ProjectCard.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import { projects } from '../data/projects';
+import { site } from '../data/site';
+import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
@@ -36,6 +39,17 @@ import { site } from '../data/site.ts';
                 </div>
             </div>
             <HeroGraphic />
+        </section>
+
+        <section
+            class="section shell reveal"
+            id="projects"
+            aria-labelledby="projects-heading"
+        >
+            <SectionHeading index="01" title="Projects" id="projects-heading" />
+            <div class="projects-grid">
+                {projects.map((project) => <ProjectCard project={project} />)}
+            </div>
         </section>
     </main>
 </BaseLayout>

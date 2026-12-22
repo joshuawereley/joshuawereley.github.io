@@ -1,0 +1,60 @@
+---
+const { project } = Astro.props;
+---
+
+<article class={`project-card accent-${project.accent}`}>
+  <div
+    class="project-media"
+    aria-label={`${project.title} project preview`}
+  >
+    {
+      project.thumbnail ? (
+        <img
+            class="media-thumbnail"
+            src={project.thumbnail}
+            alt={`${project.title} project thumbnail`}
+            loading="lazy"
+            decoding="async"
+        />
+      ) : null
+    }
+    <span class="media-code">[{project.code}]</span>
+    {
+      project.demoUrl ? (
+        <a
+            class="media-demo"
+            href={project.demoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Watch demo video <span aria-hidden="true">↗</span>
+        </a>
+      ) : null
+    }
+  </div>
+  <div class="project-content">
+    <div class="project-kicker">// PROJECT {project.code}</div>
+    <h3>{project.title}</h3>
+    <p>{project.summary}</p>
+    <dl class="project-details">
+      <div>
+        <dt>My role</dt>
+        <dd>{project.role}</dd>
+      </div>
+      <div>
+        <dt>Key features</dt>
+        <dd>
+          <ul>
+            {project.features.map((feature) => <li>{feature}</li>)}
+          </ul>
+        </dd>
+      </div>
+    </dl>
+    <p class="stack">{project.stack}</p>
+    <div class="project-actions">
+      <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</article>

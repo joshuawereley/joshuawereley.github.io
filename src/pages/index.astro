@@ -110,5 +110,18 @@ const skills = [
                 {projects.map((project) => <ProjectCard project={project} />)}
             </div>
         </section>
+
+        <section class="section shell reveal" id="resume" aria-labelledby="resume-heading">
+            <div class="resume-band">
+                <SectionHeading index="04" title="Resume" id="resume-heading" />
+                <a
+                  class="button button-primary download-button"
+                  href="/Joshua_Wereley_CV.pdf"
+                  download
+                >
+                  Download PDF <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+        </section>
     </main>
 </BaseLayout>

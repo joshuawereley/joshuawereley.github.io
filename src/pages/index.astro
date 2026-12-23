@@ -16,172 +16,178 @@ const skills = [
 ---
 
 <BaseLayout>
-    <header class="site-header">
-        <nav class="shell navigation" aria-label="Primary navigation">
-            <a class="wordmark" href="#top" aria-label="Joshua Wereley home">JW<span>.</span></a>
-            <div class="nav-links">
-                <a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-                <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href={`mailto:${site.email}`}>Email</a>
-            </div>
-        </nav>
-    </header>
-    <main id="main-content">
-        <section class="hero shell" id="top" aria-labelledby="page-title">
-            <div class="hero-copy">
-                <p class="eyebrow load-in load-in-1">
-                    SOFTWARE / SECURITY / WEB <span class="cursor" aria-hidden="true"></span>
-                </p>
-                <h1 id="page-title" class="load-in load-in-2">Joshua<br />Wereley</h1>
-                <p class="role load-in load-in-3">Software Developer</p>
-                <p class="hero-summary load-in load-in-3">
-                    I build reliable software and web applications, with a focus on security.
-                </p>
-                <div class="hero-actions load-in load-in-4">
-                    <a class="button button-primary" href="#projects">
-                        View projects <span aria-hidden="true">→</span>
-                    </a>
-                    <a class="button button-secondary" href="#contact">
-                        Get in touch <span aria-hidden="true">→</span>
-                    </a>
-                </div>
-            </div>
-            <HeroGraphic />
-        </section>
-
-        <section class="section shell reveal" id="about" aria-labelledby="about-heading">
-            <SectionHeading index="01" title="About" id="about-heading" />
-            <div class="about-grid">
-                <div class="about-primary">
-                    <p>
-                        I am pursuing a BSc Honours in Computer Science at the University of
-                        Pretoria, following my BSc in Computer Science. Alongside my studies, I
-                        enjoy tutoring and mentoring fellow learners through challenging concepts.
-                    </p>
-                    <p>
-                        I am drawn to dependable systems, thoughtful web applications, and
-                        security-conscious software. I welcome opportunities to contribute and learn
-                        with teams across the world.
-                    </p>
-                </div>
-                <div class="about-column">
-                    <h3>Currently learning</h3>
-                    <p>Full-stack development, systems design, and security fundamentals.</p>
-                </div>
-                <div class="about-column">
-                    <h3>Interests</h3>
-                    <ul class="bracket-list">
-                        <li>Software architecture</li>
-                        <li>Digital forensics</li>
-                        <li>Generic programming</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="section shell reveal" id="skills" aria-labelledby="skills-heading">
-            <SectionHeading index="02" title="Skills" id="skills-heading" />
-            <div class="skills-grid">
-              {
-                skills.map((group) => (
-                    <section
-                        class="skill-group"
-                        aria-labelledby={`${group.label.toLowerCase()}-heading`}
-                    >
-                        <h3 id={`${group.label.toLowerCase()}-heading`}>{group.label}</h3>
-                        <ul>
-                            {group.items.map((item) => (
-                                <li>{item}</li>
-                            ))}
-                        </ul>
-                    </section>
-                ))
-              }
-            </div>
-        </section>
-
-        <section
-            class="section shell reveal"
-            id="projects"
-            aria-labelledby="projects-heading"
-        >
-            <SectionHeading index="03" title="Projects" id="projects-heading" />
-            <div class="projects-grid">
-                {projects.map((project) => <ProjectCard project={project} />)}
-            </div>
-        </section>
-
-        <section class="section shell reveal" id="resume" aria-labelledby="resume-heading">
-            <div class="resume-band">
-                <SectionHeading index="04" title="Resume" id="resume-heading" />
-                <a
-                  class="button button-primary download-button"
-                  href="/Joshua_Wereley_CV.pdf"
-                  download
-                >
-                  Download PDF <span aria-hidden="true">↓</span>
-                </a>
-            </div>
-        </section>
-
-        <section class="contact shell reveal" id="contact" aria-labelledby="contact-heading">
-            <SectionHeading index="05" title="Let’s talk." id="contact-heading" />
-            <div class="contact-content">
-                <p>
-                  Have a project, opportunity, or technical problem worth discussing? I would be
-                  glad to hear from you.
-                </p>
-                <div class="contact-actions">
-                    <a class="button button-primary email-button" href={`mailto:${site.email}`}>
-                        <span>{site.email}</span><span aria-hidden="true">↗</span>
-                    </a>
-                    <a
-                        class="button button-secondary"
-                        href={site.linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        LinkedIn <span aria-hidden="true">↗</span>
-                    </a>
-                    <a
-                        class="button button-secondary"
-                        href={site.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        GitHub <span aria-hidden="true">↗</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="shell footer-inner">
-            <span>© {new Date().getFullYear()} Joshua Wereley</span>
-            <span>Built with care in South Africa · Available globally</span>
+  <header class="site-header">
+    <nav class="shell navigation" aria-label="Primary navigation">
+      <a class="wordmark" href="#top" aria-label="Joshua Wereley home"
+        >JW<span>.</span></a
+      >
+      <div class="nav-links">
+        <a href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href={`mailto:${site.email}`}>Email</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main-content">
+    <section class="hero shell" id="top" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow load-in load-in-1">
+          SOFTWARE / SECURITY / WEB <span class="cursor" aria-hidden="true"></span>
+        </p>
+        <h1 id="page-title" class="load-in load-in-2">Joshua<br />Wereley</h1>
+        <p class="role load-in load-in-3">Software Developer</p>
+        <p class="hero-summary load-in load-in-3">
+          I build reliable software and web applications, with a focus on security.
+        </p>
+        <div class="hero-actions load-in load-in-4">
+          <a class="button button-primary" href="#projects">
+            View projects <span aria-hidden="true">→</span>
+          </a>
+          <a class="button button-secondary" href="#contact">
+            Get in touch <span aria-hidden="true">→</span>
+          </a>
         </div>
-    </footer>
+      </div>
+      <HeroGraphic />
+    </section>
 
-    <script>
-        const revealTargets = document.querySelectorAll<HTMLElement>('.reveal');
+    <section class="section shell reveal" id="about" aria-labelledby="about-heading">
+      <SectionHeading index="01" title="About" id="about-heading" />
+      <div class="about-grid">
+        <div class="about-primary">
+          <p>
+            I am pursuing a BSc Honours in Computer Science at the University of
+            Pretoria, following my BSc in Computer Science. Alongside my studies, I
+            enjoy tutoring and mentoring fellow learners through challenging concepts.
+          </p>
+          <p>
+            I am drawn to dependable systems, thoughtful web applications, and
+            security-conscious software. I welcome opportunities to contribute and learn
+            with teams across the world.
+          </p>
+        </div>
+        <div class="about-column">
+          <h3>Currently learning</h3>
+          <p>Full-stack development, systems design, and security fundamentals.</p>
+        </div>
+        <div class="about-column">
+          <h3>Interests</h3>
+          <ul class="bracket-list">
+            <li>Software architecture</li>
+            <li>Digital forensics</li>
+            <li>Generic programming</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        if ('IntersectionObserver' in window) {
-            const observer = new IntersectionObserver(
-                (entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add('is-visible');
-                            observer.unobserve(entry.target);
-                        }
-                    });
-                },
-                { threshold: 0.12 },
-            );
-
-            revealTargets.forEach((target) => observer.observe(target));
-        } else {
-            revealTargets.forEach((target) => target.classList.add('is-visible'));
+    <section class="section shell reveal" id="skills" aria-labelledby="skills-heading">
+      <SectionHeading index="02" title="Skills" id="skills-heading" />
+      <div class="skills-grid">
+        {
+          skills.map((group) => (
+            <section
+              class="skill-group"
+              aria-labelledby={`${group.label.toLowerCase()}-heading`}
+            >
+              <h3 id={`${group.label.toLowerCase()}-heading`}>{group.label}</h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </section>
+          ))
         }
-    </script>
+      </div>
+    </section>
+
+    <section
+      class="section shell reveal"
+      id="projects"
+      aria-labelledby="projects-heading"
+    >
+      <SectionHeading index="03" title="Projects" id="projects-heading" />
+      <div class="projects-grid">
+        {projects.map((project) => <ProjectCard project={project} />)}
+      </div>
+    </section>
+
+    <section class="section shell reveal" id="resume" aria-labelledby="resume-heading">
+      <div class="resume-band">
+        <SectionHeading index="04" title="Resume" id="resume-heading" />
+        <a
+          class="button button-primary download-button"
+          href="/Joshua_Wereley_CV.pdf"
+          download
+        >
+          Download PDF <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <section
+      class="contact shell reveal"
+      id="contact"
+      aria-labelledby="contact-heading"
+    >
+      <SectionHeading index="05" title="Let’s talk." id="contact-heading" />
+      <div class="contact-content">
+        <p>
+          Have a project, opportunity, or technical problem worth discussing? I would be
+          glad to hear from you.
+        </p>
+        <div class="contact-actions">
+          <a class="button button-primary email-button" href={`mailto:${site.email}`}>
+            <span>{site.email}</span><span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="button button-secondary"
+            href={site.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="button button-secondary"
+            href={site.github}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© {new Date().getFullYear()} Joshua Wereley</span>
+      <span>Built with care in South Africa · Available globally</span>
+    </div>
+  </footer>
+
+  <script>
+    const revealTargets = document.querySelectorAll<HTMLElement>('.reveal');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+
+      revealTargets.forEach((target) => observer.observe(target));
+    } else {
+      revealTargets.forEach((target) => target.classList.add('is-visible'));
+    }
+  </script>
 </BaseLayout>

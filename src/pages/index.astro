@@ -5,6 +5,14 @@ import SectionHeading from '../components/SectionHeading.astro';
 import { projects } from '../data/projects';
 import { site } from '../data/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+const skills = [
+  { label: 'Languages', items: ['C#', 'Java', 'C++', 'Python'] },
+  { label: 'Frontend', items: ['TypeScript', 'Angular', 'Svelte', 'HTML / CSS'] },
+  { label: 'Backend', items: ['ASP.NET Core', '.NET', 'REST APIs'] },
+  { label: 'Databases', items: ['PostgreSQL', 'SQL Server'] },
+  { label: 'Tools', items: ['Git', 'GitHub Actions', 'Azure'] },
+];
 ---
 
 <BaseLayout>
@@ -41,19 +49,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             <HeroGraphic />
         </section>
 
-        <section
-            class="section shell reveal"
-            id="projects"
-            aria-labelledby="projects-heading"
-        >
-            <SectionHeading index="01" title="Projects" id="projects-heading" />
-            <div class="projects-grid">
-                {projects.map((project) => <ProjectCard project={project} />)}
-            </div>
-        </section>
-
         <section class="section shell reveal" id="about" aria-labelledby="about-heading">
-            <SectionHeading index="02" title="About" id="about-heading" />
+            <SectionHeading index="01" title="About" id="about-heading" />
             <div class="about-grid">
                 <div class="about-primary">
                     <p>
@@ -79,6 +76,38 @@ import BaseLayout from '../layouts/BaseLayout.astro';
                         <li>Generic programming</li>
                     </ul>
                 </div>
+            </div>
+        </section>
+
+        <section class="section shell reveal" id="skills" aria-labelledby="skills-heading">
+            <SectionHeading index="02" title="Skills" id="skills-heading" />
+            <div class="skills-grid">
+              {
+                skills.map((group) => (
+                    <section
+                        class="skill-group"
+                        aria-labelledby={`${group.label.toLowerCase()}-heading`}
+                    >
+                        <h3 id={`${group.label.toLowerCase()}-heading`}>{group.label}</h3>
+                        <ul>
+                            {group.items.map((item) => (
+                                <li>{item}</li>
+                            ))}
+                        </ul>
+                    </section>
+                ))
+              }
+            </div>
+        </section>
+
+        <section
+            class="section shell reveal"
+            id="projects"
+            aria-labelledby="projects-heading"
+        >
+            <SectionHeading index="03" title="Projects" id="projects-heading" />
+            <div class="projects-grid">
+                {projects.map((project) => <ProjectCard project={project} />)}
             </div>
         </section>
     </main>

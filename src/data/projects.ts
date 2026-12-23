@@ -15,7 +15,7 @@ export const projects: Project[] = [
         code: 'A',
         title: 'Order Management System',
         summary: 'A structured workflow for managing orders from capture through fulfilment, built to make day-to-day operations easier to follow.',
-        role: 'Full-stack Developer',
+        role: 'Full-stack Developer · DevOps Engineer',
         features: [
             'Clear order lifecycle',
             'Role-aware workflows',
@@ -29,7 +29,7 @@ export const projects: Project[] = [
         code: 'B',
         title: 'Generic Chain of Responsibility',
         summary: 'Refined a concrete example into a type-safe, reusable generic design pattern using concepts and variadic templates.',
-        role: 'Developer',
+        role: 'Developer · Researcher',
         features: [
             'Concept-checked handlers',
             'Variadic handler chains',

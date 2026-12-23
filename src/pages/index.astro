@@ -162,4 +162,26 @@ const skills = [
             <span>Built with care in South Africa · Available globally</span>
         </div>
     </footer>
+
+    <script>
+        const revealTargets = document.querySelectorAll<HTMLElement>('.reveal');
+
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.12 },
+            );
+
+            revealTargets.forEach((target) => observer.observe(target));
+        } else {
+            revealTargets.forEach((target) => target.classList.add('is-visible'));
+        }
+    </script>
 </BaseLayout>

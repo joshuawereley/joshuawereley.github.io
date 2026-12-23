@@ -633,3 +633,62 @@ h1 {
     color: var(--faint);
     font-size: 0.68rem;
 }
+@media (prefers-reduced-motion: no-preference) {
+    .load-in {
+        opacity: 0;
+        animation: settle 350ms ease-out forwards;
+    }
+    .load-in-1 {
+        animation-delay: 20ms;
+    }
+    .load-in-2 {
+        animation-delay: 80ms;
+    }
+    .load-in-3 {
+        animation-delay: 150ms;
+    }
+    .load-in-4 {
+        animation-delay: 220ms;
+    }
+    .cursor {
+        animation: cursor-pulse 1.4s steps(2, end) infinite;
+    }
+    .reveal {
+        opacity: 0;
+        transform: translateY(0.8rem);
+        transition:
+            opacity 360ms ease-out,
+            transform 360ms ease-out;
+    }
+    .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    .project-card,
+    .button {
+        transition:
+            border-color 160ms ease,
+            background-color 160ms ease,
+            transform 160ms ease;
+    }
+    .project-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-0.2rem);
+    }
+    @keyframes settle {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    @keyframes cursor-pulse {
+        50% {
+            opacity: 0.2;
+        }
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
